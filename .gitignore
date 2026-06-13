@@ -1,0 +1,33 @@
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Large or generated ML artifacts
+data/
+datasets/
+outputs/
+output/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+
+# Colab/local uploads
+resume_data/
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
